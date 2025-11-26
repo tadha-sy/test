@@ -1,0 +1,31 @@
+cd D:\pbo; "JAVA_HOME=D:\\Apache NetBeans\\jdk" cmd /c "\"D:\\Apache NetBeans\\java\\maven\\bin\\mvn.cmd\" -Dexec.vmArgs= \"-Dexec.args=${exec.vmArgs} -classpath %classpath ${exec.mainClass} ${exec.appArgs}\" -Dexec.appArgs= -Dexec.mainClass=Pbo \"-Dexec.executable=D:\\Apache NetBeans\\jdk\\bin\\java.exe\" \"-Dmaven.ext.class.path=D:\\Apache NetBeans\\java\\maven-nblib\\netbeans-eventspy.jar\" --no-transfer-progress process-classes org.codehaus.mojo:exec-maven-plugin:3.1.0:exec"
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.fusesource.jansi.internal.JansiLoader in an unnamed module (file:/D:/Apache%20NetBeans/java/maven/lib/jansi-2.4.1.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/D:/Apache%20NetBeans/java/maven/lib/guava-33.2.1-jre.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Scanning for projects...
+
+-----------------------------< tadha:pbo >------------------------------
+Building pbo 1.0-SNAPSHOT
+  from pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- resources:3.3.1:resources (default-resources) @ pbo ---
+skip non existing resourceDirectory D:\pbo\src\main\resources
+
+--- compiler:3.13.0:compile (default-compile) @ pbo ---
+Recompiling the module because of changed source code.
+Compiling 1 source file with javac [debug release 24] to target\classes
+
+--- exec:3.1.0:exec (default-cli) @ pbo ---
+------------------------------------------------------------------------
+BUILD SUCCESS
+------------------------------------------------------------------------
+Total time:  18.358 s
+Finished at: 2025-11-26T23:17:12+07:00
+------------------------------------------------------------------------
